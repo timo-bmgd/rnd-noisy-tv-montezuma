@@ -1,0 +1,9 @@
+runs/
+videos/
+checkpoints/
+logs/
+slurm-logs/*
+!slurm-logs/.gitkeep
+**/__pycache__/
+.venv/
+.DS_Store
